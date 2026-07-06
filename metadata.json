@@ -1,0 +1,6 @@
+{
+  "name": "幣別換算工具",
+  "description": "簡潔即時的多國幣別換算與匯率計算小工具",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
